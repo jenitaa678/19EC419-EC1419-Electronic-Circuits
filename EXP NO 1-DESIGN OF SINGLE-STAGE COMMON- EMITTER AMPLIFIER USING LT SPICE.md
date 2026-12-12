@@ -12,14 +12,18 @@
 
 
 ## circuit diagram
-<img width="1290" height="685" alt="image" src="https://github.com/user-attachments/assets/5518497d-fb33-4f7a-8847-c95a9ac32e60" />
+<img width="283" height="577" alt="image" src="https://github.com/user-attachments/assets/91714788-341e-47f7-a6b3-7d2557452b1d" />
+
 
 ## graph
-<img width="1835" height="581" alt="image" src="https://github.com/user-attachments/assets/28c156c5-cb3f-4394-b18b-cd765673e6d7" />
+<img width="1298" height="1430" alt="image" src="https://github.com/user-attachments/assets/d330cda7-55c1-4a87-954a-f2ac254c27e7" />
+
 
 ## calculation
-<img width="397" height="620" alt="image" src="https://github.com/user-attachments/assets/d2e3cf27-d552-4140-a204-07abef05ce8b" />
+<img width="347" height="562" alt="image" src="https://github.com/user-attachments/assets/d31f9020-d0cf-410f-870f-665aac81a0a3" />
+
 
 ## result
-<img width="252" height="420" alt="image" src="https://github.com/user-attachments/assets/d61044c9-6d60-468f-81c7-7e411922f998" />
+<img width="1455" height="1600" alt="image" src="https://github.com/user-attachments/assets/b24a3f27-a40a-4ce4-9dc0-eee0fc162527" />
+
 
