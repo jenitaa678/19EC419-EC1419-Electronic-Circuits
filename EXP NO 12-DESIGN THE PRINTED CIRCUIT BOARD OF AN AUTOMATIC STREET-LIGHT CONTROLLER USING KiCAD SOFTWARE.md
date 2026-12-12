@@ -8,9 +8,13 @@
 
 
 ## Kicad circuit diagram
+<img width="1298" height="1600" alt="image" src="https://github.com/user-attachments/assets/1f77a9bd-80a8-407d-ab06-1208f4179f00" />
 
 ## PCB layout view
+<img width="1020" height="1586" alt="image" src="https://github.com/user-attachments/assets/6ce64dc8-88ec-4799-bd29-e2358cffd06d" />
 
 ## PCB 3D view
+<img width="933" height="1600" alt="image" src="https://github.com/user-attachments/assets/07ec1e1a-44af-4436-b533-61bc6535bfb7" />
 
 ## result
+<img width="1298" height="1345" alt="image" src="https://github.com/user-attachments/assets/d3c2247b-1a28-4fba-b6c4-9ea3fc57307f" />
